@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — QuranFlow</title>
+<style>
+  :root{
+    --bg:#0B0B0D; --surface:#16181F; --gold:#D4AF6E; --gold-light:#E2C68A;
+    --text:#F5EFE3; --text-soft:#CBBFA6; --muted:#8E836D; --border:#26282F;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:Georgia,'Times New Roman',serif; line-height:1.7;
+    padding:0 20px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  header{
+    text-align:center; padding:64px 0 40px;
+    border-bottom:1px solid var(--border); margin-bottom:48px;
+  }
+  .brand{
+    font-size:13px; letter-spacing:4px; text-transform:uppercase;
+    color:var(--gold); font-family:'Courier New',monospace; margin-bottom:18px;
+  }
+  h1{font-size:34px; font-weight:normal; color:var(--gold-light); margin-bottom:10px}
+  .updated{font-size:13px; color:var(--muted); font-family:'Courier New',monospace}
+  h2{
+    font-size:22px; color:var(--gold); font-weight:normal;
+    margin:42px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--border);
+  }
+  p{margin-bottom:16px; color:var(--text-soft)}
+  ul{margin:0 0 16px 22px; color:var(--text-soft)}
+  li{margin-bottom:9px}
+  strong{color:var(--text)}
+  a{color:var(--gold-light)}
+  .note{
+    background:var(--surface); border:1px solid var(--border);
+    border-left:3px solid var(--gold); border-radius:8px;
+    padding:18px 22px; margin:20px 0; color:var(--text-soft); font-size:15px;
+  }
+  footer{
+    margin-top:56px; padding-top:24px; border-top:1px solid var(--border);
+    text-align:center; color:var(--muted); font-size:13px;
+    font-family:'Courier New',monospace;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">QuranFlow</div>
+    <h1>Politique de confidentialité</h1>
+    <div class="updated">Dernière mise à jour : 29 mai 2026</div>
+  </header>
+
+  <p>La présente politique décrit quelles informations l'application <strong>QuranFlow</strong> traite, dans quel but, et les choix dont vous disposez. Nous avons conçu QuranFlow pour fonctionner en demandant le minimum de données. L'application <strong>ne requiert aucun compte, aucune inscription, ni aucune adresse e-mail</strong>.</p>
+
+  <h2>1. Données que nous ne collectons pas</h2>
+  <p>QuranFlow <strong>ne collecte aucune donnée permettant de vous identifier personnellement</strong>. Concrètement, nous ne demandons et ne stockons pas :</p>
+  <ul>
+    <li>votre nom, votre adresse e-mail ou votre numéro de téléphone ;</li>
+    <li>vos contacts, vos photos ou les fichiers de votre appareil ;</li>
+    <li>votre position géographique précise.</li>
+  </ul>
+  <p>Il n'existe aucun système de connexion ou de compte utilisateur dans l'application.</p>
+
+  <h2>2. Identifiant d'appareil pseudonyme</h2>
+  <p>Pour enregistrer votre progression de mémorisation, l'application génère localement un <strong>identifiant aléatoire</strong> (par exemple : <em>device_xxxxxxx</em>) lors de la première utilisation. Cet identifiant est stocké sur votre appareil et sert uniquement de clé technique pour rattacher vos données de progression entre elles.</p>
+  <div class="note">Cet identifiant est <strong>généré de façon aléatoire par l'application</strong>. Il n'est lié à aucun identifiant matériel de votre téléphone (ni IMEI, ni numéro de série, ni identifiant publicitaire) et ne permet pas de remonter à votre identité.</div>
+
+  <h2>3. Données de progression</h2>
+  <p>Lorsque vous utilisez le mode de mémorisation (Hifdh), l'application enregistre votre progression afin de vous permettre de la retrouver. Ces données comprennent :</p>
+  <ul>
+    <li>les sourates et versets travaillés ;</li>
+    <li>le nombre de répétitions et le statut « mémorisé » ;</li>
+    <li>vos séries quotidiennes (streaks) et les dates de pratique.</li>
+  </ul>
+  <p>Ces informations sont associées à l'identifiant pseudonyme décrit ci-dessus et sont stockées sur notre prestataire d'hébergement de base de données, <strong>Supabase</strong>, afin d'assurer la sauvegarde de votre progression. Elles ne contiennent aucune donnée personnelle identifiante.</p>
+
+  <h2>4. Microphone et reconnaissance vocale</h2>
+  <p>QuranFlow propose une fonctionnalité de récitation qui peut utiliser le <strong>microphone</strong> de votre appareil afin de reconnaître les versets récités. Cette fonctionnalité s'appuie sur le <strong>service de reconnaissance vocale intégré à votre système d'exploitation</strong> (Google sur Android, Apple sur iOS).</p>
+  <div class="note">Lorsque cette fonctionnalité est active, l'audio capté peut être transmis au service de reconnaissance vocale de votre système d'exploitation pour être converti en texte, conformément à la politique de confidentialité de votre fournisseur (Google ou Apple). QuranFlow <strong>ne conserve ni n'enregistre vos enregistrements audio</strong> et n'y accède que pendant l'utilisation active de cette fonctionnalité.</div>
+  <p>Le microphone n'est jamais utilisé en arrière-plan ni à votre insu. Vous pouvez à tout moment refuser ou révoquer cette autorisation dans les réglages de votre appareil ; les autres fonctionnalités de l'application resteront accessibles.</p>
+
+  <h2>5. Lecture audio des récitations</h2>
+  <p>Pour la lecture des récitations du Coran, l'application récupère des fichiers audio depuis des sources publiques en ligne. Cette opération nécessite une connexion Internet mais ne transmet aucune information personnelle vous concernant.</p>
+
+  <h2>6. Préférences locales</h2>
+  <p>Vos préférences (langue de l'interface, récitateur sélectionné, réglages d'affichage) sont conservées <strong>localement sur votre appareil</strong> et ne sont pas transmises.</p>
+
+  <h2>7. Publicité et partage de données</h2>
+  <p>QuranFlow <strong>n'affiche aucune publicité</strong>, n'utilise aucun traceur publicitaire et <strong>ne vend ni ne loue vos données à des tiers</strong>. Aucune donnée n'est partagée à des fins commerciales ou marketing.</p>
+
+  <h2>8. Conservation et suppression</h2>
+  <p>Vos données de progression sont conservées tant que vous utilisez l'application. La désinstallation de l'application supprime l'identifiant pseudonyme stocké sur votre appareil. Pour demander la suppression des données de progression associées à votre identifiant côté serveur, contactez-nous à l'adresse ci-dessous.</p>
+
+  <h2>9. Enfants</h2>
+  <p>L'application s'adresse à un public général et ne collecte pas sciemment de données personnelles identifiantes, y compris concernant les enfants.</p>
+
+  <h2>10. Modifications</h2>
+  <p>Cette politique pourra être mise à jour. Toute modification sera publiée sur cette page avec une nouvelle date de mise à jour.</p>
+
+  <h2>11. Contact</h2>
+  <p>Pour toute question relative à cette politique ou à vos données, vous pouvez nous écrire à :</p>
+  <p><strong><a href="mailto:sagepra9@gmail.com">sagepra9@gmail.com</a></strong></p>
+
+  <footer>QuranFlow — Plusieurs récitateurs. Une mémorisation.</footer>
+
+</div>
+</body>
+</html>
