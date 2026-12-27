@@ -45,70 +45,98 @@
     text-align:center; color:var(--muted); font-size:13px;
     font-family:'Courier New',monospace;
   }
+  .langues{margin-top:18px;font-size:15px}
+  .langues a{margin:0 10px}
+  section+section{margin-top:90px;border-top:1px solid var(--border)}
 </style>
 </head>
 <body>
 <div class="wrap">
-
+<section id="fr" lang="fr">
   <header>
     <div class="brand">QuranFlow</div>
     <h1>Politique de confidentialité</h1>
-    <div class="updated">Dernière mise à jour : 29 mai 2026</div>
+    <div class="updated">Dernière mise à jour : 27 décembre 2026</div>
+    <p class="langues"><a href="#fr">Français</a><a href="#en">English</a></p>
   </header>
-
-  <p>La présente politique décrit quelles informations l'application <strong>QuranFlow</strong> traite, dans quel but, et les choix dont vous disposez. Nous avons conçu QuranFlow pour fonctionner en demandant le minimum de données. L'application <strong>ne requiert aucun compte, aucune inscription, ni aucune adresse e-mail</strong>.</p>
-
-  <h2>1. Données que nous ne collectons pas</h2>
-  <p>QuranFlow <strong>ne collecte aucune donnée permettant de vous identifier personnellement</strong>. Concrètement, nous ne demandons et ne stockons pas :</p>
+  <p><strong>QuranFlow</strong> fonctionne sans compte, sans inscription et sans adresse e-mail. Il n'y a ni publicité ni traceur publicitaire, et vos données ne sont ni vendues ni louées.</p>
+  <p>Cette page explique ce que l'application garde sur votre téléphone, les services qu'elle contacte, et vos choix.</p>
+  <h2>1. Votre voix</h2>
+  <p>La récitation utilise le microphone pour reconnaître les mots que vous dites. À partir de la version 1.2, <strong>cette reconnaissance se fait entièrement sur votre téléphone</strong> : votre voix n'est envoyée ni à nous, ni à personne.</p>
+  <p>Le son reste en mémoire le temps de la récitation, pour que vous puissiez vous réécouter. Si vous touchez « Ma voix », un petit fichier temporaire est créé sur votre téléphone ; il est remplacé à l'écoute suivante.</p>
+  <p>Le microphone s'ouvre seulement quand vous récitez. Vous pouvez retirer l'autorisation à tout moment dans les réglages de votre téléphone ; le reste de l'application continue de fonctionner.</p>
+  <p><em>Versions 1.1 et antérieures :</em> si une fonction de reconnaissance vocale était utilisée, elle passait par le service de votre téléphone (Google ou Apple), selon leurs propres règles.</p>
+  <h2>2. Ce qui reste sur votre téléphone</h2>
+  <p>Votre progression, vos révisions, les mots que vous avez manqués, vos résultats de quiz, vos cartes, vos favoris et vos réglages sont enregistrés sur votre téléphone. Désinstaller l'application les efface.</p>
+  <p>Le rappel quotidien est programmé par votre téléphone lui-même, sans passer par un serveur.</p>
+  <h2>3. L'ancienne progression en ligne</h2>
+  <p>Les premières versions gardaient aussi la progression de mémorisation chez notre hébergeur, <strong>Supabase</strong>, sous un identifiant aléatoire qui ne donne pas votre identité. L'application récupère cette progression une fois, puis n'y écrit plus rien. Vous pouvez demander sa suppression à l'adresse ci-dessous.</p>
+  <h2>4. Les services contactés</h2>
+  <p>Pour fonctionner, l'application télécharge des contenus ou demande une information. Comme pour tout site, le service contacté voit alors votre adresse IP et des informations techniques habituelles. Nous ne lui envoyons ni votre voix, ni votre progression.</p>
   <ul>
-    <li>votre nom, votre adresse e-mail ou votre numéro de téléphone ;</li>
-    <li>vos contacts, vos photos ou les fichiers de votre appareil ;</li>
-    <li>votre position géographique précise.</li>
+    <li>Récitations, minutages et traductions : quran.com, mp3quran.net et everyayah.com.</li>
+    <li>Fichiers du moteur de récitation, téléchargés une seule fois : GitHub, et tilawa.dev en secours.</li>
+    <li>Vérification de la dernière version : Supabase.</li>
+    <li>Mises à jour de l'application : Expo.</li>
   </ul>
-  <p>Il n'existe aucun système de connexion ou de compte utilisateur dans l'application.</p>
-
-  <h2>2. Identifiant d'appareil pseudonyme</h2>
-  <p>Pour enregistrer votre progression de mémorisation, l'application génère localement un <strong>identifiant aléatoire</strong> (par exemple : <em>device_xxxxxxx</em>) lors de la première utilisation. Cet identifiant est stocké sur votre appareil et sert uniquement de clé technique pour rattacher vos données de progression entre elles.</p>
-  <div class="note">Cet identifiant est <strong>généré de façon aléatoire par l'application</strong>. Il n'est lié à aucun identifiant matériel de votre téléphone (ni IMEI, ni numéro de série, ni identifiant publicitaire) et ne permet pas de remonter à votre identité.</div>
-
-  <h2>3. Données de progression</h2>
-  <p>Lorsque vous utilisez le mode de mémorisation (Hifdh), l'application enregistre votre progression afin de vous permettre de la retrouver. Ces données comprennent :</p>
+  <h2>5. Abonnement QuranFlow Premium</h2>
+  <p>L'abonnement est facultatif. Le paiement est entièrement géré par <strong>Google Play</strong> ou par l'<strong>App Store</strong>. Nous ne voyons ni votre nom, ni votre carte, ni vos coordonnées bancaires.</p>
+  <p>L'application demande seulement au magasin si un abonnement est en cours, et garde la réponse sur votre téléphone. Vous pouvez l'arrêter à tout moment dans votre compte Google Play ou App Store.</p>
+  <h2>6. Dons</h2>
+  <p>Le bouton de soutien ouvre la page Ko-fi, en dehors de l'application. Ko-fi et le service de paiement que vous y choisissez appliquent leurs propres règles. Un don ne débloque rien dans l'application.</p>
+  <h2>7. Enfants</h2>
+  <p>L'application s'adresse à tous et ne demande aucune information personnelle, y compris aux enfants. Un abonnement passe toujours par le compte du magasin et ses contrôles.</p>
+  <h2>8. Vos droits</h2>
+  <p>Vous pouvez demander à connaître, corriger ou supprimer les données liées à votre ancien identifiant, ou poser toute question. Vous pouvez aussi vous adresser à l'autorité de protection des données de votre pays (en France, la CNIL).</p>
+  <h2>9. Modifications</h2>
+  <p>Si cette politique change, la nouvelle version sera publiée ici avec sa date.</p>
+  <h2>10. Contact</h2>
+  <p>Responsable : Mandiaye NDIAYE, entrepreneur individuel, France.</p>
+  <p><strong><a href="mailto:sagepra10@gmail.com">sagepra10@gmail.com</a></strong></p>
+</section>
+<section id="en" lang="en">
+  <header>
+    <div class="brand">QuranFlow</div>
+    <h1>Privacy policy</h1>
+    <div class="updated">Last updated: 27 December 2026</div>
+    <p class="langues"><a href="#fr">Français</a><a href="#en">English</a></p>
+  </header>
+  <p><strong>QuranFlow</strong> works without an account, a sign-up or an email address. There are no ads and no advertising trackers, and your data is neither sold nor rented.</p>
+  <p>This page explains what the app keeps on your phone, which services it contacts, and your choices.</p>
+  <h2>1. Your voice</h2>
+  <p>Recitation uses the microphone to recognise the words you say. From version 1.2, <strong>this recognition happens entirely on your phone</strong>: your voice is not sent to us or to anyone else.</p>
+  <p>The sound stays in memory during the recitation so that you can listen to yourself. If you tap “My voice”, a small temporary file is created on your phone; it is replaced the next time you listen.</p>
+  <p>The microphone opens only when you recite. You can withdraw the permission at any time in your phone's settings; the rest of the app keeps working.</p>
+  <p><em>Versions 1.1 and earlier:</em> if a speech recognition feature was used, it went through your phone's own service (Google or Apple), under their own rules.</p>
+  <h2>2. What stays on your phone</h2>
+  <p>Your progress, reviews, missed words, quiz results, cards, favourites and settings are saved on your phone. Uninstalling the app deletes them.</p>
+  <p>The daily reminder is scheduled by your phone itself, without going through a server.</p>
+  <h2>3. Earlier online progress</h2>
+  <p>The first versions also kept memorisation progress with our host, <strong>Supabase</strong>, under a random identifier that does not reveal who you are. The app retrieves that progress once and no longer writes anything there. You can ask for it to be deleted at the address below.</p>
+  <h2>4. Services contacted</h2>
+  <p>To work, the app downloads content or asks for a piece of information. As with any website, the service contacted then sees your IP address and the usual technical information. We send it neither your voice nor your progress.</p>
   <ul>
-    <li>les sourates et versets travaillés ;</li>
-    <li>le nombre de répétitions et le statut « mémorisé » ;</li>
-    <li>vos séries quotidiennes (streaks) et les dates de pratique.</li>
+    <li>Recitations, timings and translations: quran.com, mp3quran.net and everyayah.com.</li>
+    <li>Recitation engine files, downloaded once: GitHub, with tilawa.dev as a fallback.</li>
+    <li>Latest version check: Supabase.</li>
+    <li>App updates: Expo.</li>
   </ul>
-  <p>Ces informations sont associées à l'identifiant pseudonyme décrit ci-dessus et sont stockées sur notre prestataire d'hébergement de base de données, <strong>Supabase</strong>, afin d'assurer la sauvegarde de votre progression. Elles ne contiennent aucune donnée personnelle identifiante.</p>
-
-  <h2>4. Microphone et reconnaissance vocale</h2>
-  <p>QuranFlow propose une fonctionnalité de récitation qui peut utiliser le <strong>microphone</strong> de votre appareil afin de reconnaître les versets récités. Cette fonctionnalité s'appuie sur le <strong>service de reconnaissance vocale intégré à votre système d'exploitation</strong> (Google sur Android, Apple sur iOS).</p>
-  <div class="note">Lorsque cette fonctionnalité est active, l'audio capté peut être transmis au service de reconnaissance vocale de votre système d'exploitation pour être converti en texte, conformément à la politique de confidentialité de votre fournisseur (Google ou Apple). QuranFlow <strong>ne conserve ni n'enregistre vos enregistrements audio</strong> et n'y accède que pendant l'utilisation active de cette fonctionnalité.</div>
-  <p>Le microphone n'est jamais utilisé en arrière-plan ni à votre insu. Vous pouvez à tout moment refuser ou révoquer cette autorisation dans les réglages de votre appareil ; les autres fonctionnalités de l'application resteront accessibles.</p>
-
-  <h2>5. Lecture audio des récitations</h2>
-  <p>Pour la lecture des récitations du Coran, l'application récupère des fichiers audio depuis des sources publiques en ligne. Cette opération nécessite une connexion Internet mais ne transmet aucune information personnelle vous concernant.</p>
-
-  <h2>6. Préférences locales</h2>
-  <p>Vos préférences (langue de l'interface, récitateur sélectionné, réglages d'affichage) sont conservées <strong>localement sur votre appareil</strong> et ne sont pas transmises.</p>
-
-  <h2>7. Publicité et partage de données</h2>
-  <p>QuranFlow <strong>n'affiche aucune publicité</strong>, n'utilise aucun traceur publicitaire et <strong>ne vend ni ne loue vos données à des tiers</strong>. Aucune donnée n'est partagée à des fins commerciales ou marketing.</p>
-
-  <h2>8. Conservation et suppression</h2>
-  <p>Vos données de progression sont conservées tant que vous utilisez l'application. La désinstallation de l'application supprime l'identifiant pseudonyme stocké sur votre appareil. Pour demander la suppression des données de progression associées à votre identifiant côté serveur, contactez-nous à l'adresse ci-dessous.</p>
-
-  <h2>9. Enfants</h2>
-  <p>L'application s'adresse à un public général et ne collecte pas sciemment de données personnelles identifiantes, y compris concernant les enfants.</p>
-
-  <h2>10. Modifications</h2>
-  <p>Cette politique pourra être mise à jour. Toute modification sera publiée sur cette page avec une nouvelle date de mise à jour.</p>
-
-  <h2>11. Contact</h2>
-  <p>Pour toute question relative à cette politique ou à vos données, vous pouvez nous écrire à :</p>
-  <p><strong><a href="mailto:sagepra9@gmail.com">sagepra9@gmail.com</a></strong></p>
-
-  <footer>QuranFlow — Plusieurs récitateurs. Une mémorisation.</footer>
-
+  <h2>5. QuranFlow Premium subscription</h2>
+  <p>The subscription is optional. Payment is handled entirely by <strong>Google Play</strong> or the <strong>App Store</strong>. We never see your name, your card or your bank details.</p>
+  <p>The app only asks the store whether a subscription is active, and keeps the answer on your phone. You can cancel at any time in your Google Play or App Store account.</p>
+  <h2>6. Donations</h2>
+  <p>The support button opens the Ko-fi page, outside the app. Ko-fi and the payment service you choose there apply their own rules. A donation unlocks nothing in the app.</p>
+  <h2>7. Children</h2>
+  <p>The app is for everyone and asks for no personal information, from children included. A subscription always goes through the store account and its controls.</p>
+  <h2>8. Your rights</h2>
+  <p>You can ask to see, correct or delete the data linked to your earlier identifier, or ask any question. You can also contact the data protection authority of your country (in France, the CNIL).</p>
+  <h2>9. Changes</h2>
+  <p>If this policy changes, the new version will be published here with its date.</p>
+  <h2>10. Contact</h2>
+  <p>Responsible party: Mandiaye NDIAYE, sole trader, France.</p>
+  <p><strong><a href="mailto:sagepra10@gmail.com">sagepra10@gmail.com</a></strong></p>
+</section>
+  <footer>QuranFlow</footer>
 </div>
 </body>
 </html>
